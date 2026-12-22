@@ -4,8 +4,8 @@ const { t, locale } = useI18n()
 const localePath = useLocalePath()
 const { data: categories, error } = await useFetch('/api/categories', { query: { lang: locale.value } })
 if (error.value) throw createError({ statusCode: error.value.statusCode ?? 500, fatal: true })
-const total = computed(() => categories.value?.reduce((sum, c) => sum + c.count, 0) ?? 0)
-useSeoMeta({ description: () => t('home.intro', { count: total.value }) })
+const categoryNames = computed(() => categories.value?.map((c) => c.title).join(', ') ?? '')
+useSeoMeta({ description: () => categoryNames.value })
 </script>
 
 <template>
@@ -16,7 +16,7 @@ useSeoMeta({ description: () => t('home.intro', { count: total.value }) })
         <div>
           <p class="text-sm font-semibold tracking-[0.12em] uppercase">{{ t('home.eyebrow') }}</p>
           <h1 class="mt-3 text-4xl sm:text-5xl">{{ t('home.title') }}</h1>
-          <p class="mt-5 max-w-prose text-lg">{{ t('home.intro', { count: total }) }}</p>
+          <p class="mt-5 max-w-prose text-lg">{{ categoryNames }}</p>
           <div class="mt-8 flex flex-wrap gap-3">
             <NuxtLink :to="localePath('map')" class="btn-light">{{ t('home.openMap') }}</NuxtLink>
             <a href="#categories" class="btn border-2 border-white text-white hover:bg-brand-dark">{{ t('home.seeCategories') }}</a>
@@ -38,9 +38,9 @@ useSeoMeta({ description: () => t('home.intro', { count: total.value }) })
           />
         </li>
         <li>
-          <NuxtLink :to="localePath('map')" class="on-brand flex h-full min-h-40 flex-col justify-end rounded-2xl bg-brand p-6 text-white no-underline hover:bg-brand-dark">
-            <span class="font-serif text-2xl font-semibold">{{ t('home.mapTile') }}</span>
-            <span class="mt-1">{{ t('home.mapTileText') }}</span>
+          <NuxtLink :to="localePath('map')" class="on-brand flex h-full min-h-40 flex-col items-center justify-center gap-4 rounded-2xl bg-brand p-6 text-center text-white no-underline hover:bg-brand-dark">
+            <img src="/logo.svg" alt="" width="96" height="96" class="rounded-lg">
+            <span class="text-xl font-bold">{{ t('home.mapTileText') }}</span>
           </NuxtLink>
         </li>
       </ul>

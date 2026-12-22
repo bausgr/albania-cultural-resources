@@ -2,7 +2,7 @@
   "site": { "name": "Resurset Kulturore të Shqipërisë", "titleTop": "Resurset Kulturore", "titleBottom": "të Shqipërisë" },
   "nav": { "home": "Kreu", "categories": "Kategoritë", "map": "Harta", "credits": "Kontribuesit", "menu": "Menyja", "main": "Navigimi kryesor", "footer": "Navigimi i fundfaqes", "breadcrumb": "Shtegu", "skip": "Kalo te përmbajtja" },
   "capsules": { "label": "Pamje nga Shqipëria", "gorica": "Ura e Goricës në Berat", "castle": "Kalaja e Beratit", "church": "Kisha e Shën Triadhës në Berat", "town": "Qyteti i Beratit", "prespa": "Piktura shkëmbore në Prespë" },
-  "home": { "eyebrow": "Harta kulturore", "title": "Monumente, vende dhe tradita të Shqipërisë", "intro": "Kala, kisha, qytete antike, ura dhe muze: {count} zëra me fotografi, në njëmbëdhjetë kategori.", "openMap": "Hap hartën", "seeCategories": "Shiko kategoritë", "browse": "Shfleto", "mapTile": "Të gjitha në hartë", "mapTileText": "Gjeni monumentet sipas zonës." },
+  "home": { "eyebrow": "Harta kulturore", "title": "Monumente, vende dhe tradita të Shqipërisë", "openMap": "Hap hartën", "seeCategories": "Shiko kategoritë", "browse": "Shfleto", "mapTileText": "Harta me monumentet sipas zonës" },
   "count": { "entries": "{n} zëra | {n} zë | {n} zëra", "monuments": "{n} monumente | {n} monument | {n} monumente", "onMap": "{n} monumente në hartë | {n} monument në hartë | {n} monumente në hartë" },
   "filter": { "all": "Të gjitha", "subcategory": "Nënkategoria", "district": "Zona", "empty": "Nuk ka monumente me këta filtra. Provoni një zonë tjetër." },
   "category": { "intro": "Hyrje", "readIntro": "Lexoni të gjithë hyrjen" },
