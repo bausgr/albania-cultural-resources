@@ -52,3 +52,47 @@
   height: 257px !important;
   mix-blend-mode: normal;
 }
+
+/* Map pins and the card that previews a monument. */
+.map-pin {
+  border-radius: 50%;
+}
+.map-pin .pin {
+  display: block;
+  transition: transform 150ms ease;
+}
+.map-pin:hover .pin,
+.map-pin:focus-visible .pin {
+  transform: scale(1.35);
+}
+.map-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--color-ink);
+  text-decoration: none;
+  box-shadow: 0 12px 32px rgb(33 26 24 / 0.28);
+}
+.map-card:focus-visible {
+  outline: 3px solid var(--color-brand);
+  outline-offset: 2px;
+}
+.map-card-arrow {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  background: #fff;
+  rotate: 45deg;
+}
+.map-card-enter-active,
+.map-card-leave-active {
+  transition: opacity 150ms ease, scale 150ms ease;
+}
+.map-card-enter-from,
+.map-card-leave-to {
+  opacity: 0;
+  scale: 0.96;
+}

@@ -131,13 +131,25 @@ test('the gallery shows a portrait photo whole', async ({ page }) => {
   expect(fits).toEqual({ ratio: true, notEnlarged: true })
 })
 
-test('a map popup link opens the monument without reloading', async ({ page }) => {
+test('a map card opens the monument without reloading', async ({ page }) => {
   await page.goto('/el/map', { waitUntil: 'networkidle' })
   await page.evaluate(() => Object.assign(window, { sameDocument: true }))
   await page.getByRole('list', { name: 'Μνημεία' }).getByRole('button').first().click()
-  await page.locator('.leaflet-popup').getByRole('link').click()
+  await page.locator('a.map-card').click()
   await expect(page).toHaveURL(/\/el\/monuments\//)
   expect(await page.evaluate(() => 'sameDocument' in window)).toBe(true)
+})
+
+test('a map pin shows its card on focus, and the keyboard can use it', async ({ page }) => {
+  await page.goto('/el/map', { waitUntil: 'networkidle' })
+  const pin = page.locator('.leaflet-container').getByRole('button', { name: 'Απολλωνία', exact: true })
+  const card = page.locator('a.map-card')
+  await pin.focus()
+  await expect(card).toContainText('Απολλωνία')
+  await pin.press('Enter')
+  await expect(card).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(card).toBeHidden()
 })
 
 test('the mobile menu closes after choosing the current page', async ({ page }) => {
