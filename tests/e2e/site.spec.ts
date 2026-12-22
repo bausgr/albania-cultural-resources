@@ -176,6 +176,7 @@ test('highlights exactly one menu link for where the visitor is', async ({ page 
   for (const path of ['/el/categories/kisha', '/el/monuments/apollonia', '/el#categories']) {
     await page.goto(path, { waitUntil: 'networkidle' })
     await expect(current).toHaveText('Κατηγορίες')
+    await expect(menu.locator('a[aria-current]')).toHaveText('Κατηγορίες')
   }
 })
 
