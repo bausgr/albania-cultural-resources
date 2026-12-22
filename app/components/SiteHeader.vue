@@ -32,7 +32,7 @@ const current = computed(() => {
       <nav id="menu" :aria-label="t('nav.main')" class="w-full md:ml-auto md:block md:w-auto" :class="{ hidden: !open }">
         <ul class="flex flex-col md:flex-row md:items-center md:gap-1" @click="open = false">
           <li v-for="link in links" :key="link.label">
-            <NuxtLink :to="link.to" class="flex min-h-11 items-center rounded-lg px-3 font-semibold no-underline hover:bg-brand-dark" :class="{ 'bg-brand-dark': current === link.name }" :aria-current-value="current === link.name ? 'page' : 'false'">{{ link.label }}</NuxtLink>
+            <NuxtLink :to="link.to" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark" :class="current === link.name ? 'bg-brand-dark underline decoration-2 underline-offset-8' : 'no-underline'" :aria-current-value="current === link.name ? 'page' : 'false'">{{ link.label }}</NuxtLink>
           </li>
           <li class="flex items-center gap-1 md:ml-4 md:border-l md:border-white/40 md:pl-4">
             <template v-for="item in locales" :key="item.code">
