@@ -7,9 +7,11 @@ import { keepFresh } from './keep-fresh';
 let prisma: PrismaClient | undefined;
 
 function client() {
-  const connectionString = process.env.DATABASE_URL;
+  // Vercel's database integration puts the pooled address in its own variable.
+  const connectionString = process.env.DATABASE_URL_POOLED || process.env.DATABASE_URL;
   if (!connectionString) throw new Error('DATABASE_URL is not set');
-  prisma ??= new PrismaClient({ adapter: new PrismaPg({ connectionString }) });
+  // Without time limits a hanging database blocks every request, and the cached content is never used.
+  prisma ??= new PrismaClient({ adapter: new PrismaPg({ connectionString, connectionTimeoutMillis: 5_000, query_timeout: 10_000 }) });
   return prisma;
 }
 

@@ -20,6 +20,6 @@ export default defineConfig({
     command: 'node .output/server/index.mjs',
     url: `http://127.0.0.1:${port}/`,
     reuseExistingServer: false,
-    env: { NUXT_PUBLIC_SITE_URL: 'https://site.example', HOST: '127.0.0.1', PORT: port, DATABASE_URL: process.env.DATABASE_URL ?? '' },
+    env: { NUXT_PUBLIC_SITE_URL: 'https://site.example', HOST: '127.0.0.1', PORT: port, DATABASE_URL: process.env.DATABASE_URL ?? '', DATABASE_URL_POOLED: '' },
   },
 })

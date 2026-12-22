@@ -109,9 +109,11 @@ test('a malformed address is not found, not an error', async ({ page }) => {
 })
 
 test('a missing file gets a short answer', async ({ request }) => {
-  const response = await request.get('/photos/nope.jpg')
-  expect(response.status()).toBe(404)
-  expect(await response.text()).toBe('Not found')
+  for (const path of ['/photos/nope.jpg', '/photos', '/partners?x=1', '/_nuxt']) {
+    const response = await request.get(path)
+    expect(response.status()).toBe(404)
+    expect(await response.text()).toBe('Not found')
+  }
 })
 
 test('the sitemap uses the configured address', async ({ request }) => {
