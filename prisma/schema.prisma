@@ -1,0 +1,83 @@
+datasource db {
+  provider = "postgresql"
+}
+
+generator client {
+  provider            = "prisma-client"
+  output              = "../server/generated/prisma"
+  importFileExtension = "ts"
+}
+
+model Category {
+  id            Int           @id
+  slug          String        @unique
+  titleEl       String
+  titleSq       String
+  subcategories Subcategory[]
+}
+
+model Subcategory {
+  id         Int        @id
+  categoryId Int
+  category   Category   @relation(fields: [categoryId], references: [id])
+  titleEl    String
+  titleSq    String
+  monuments  Monument[]
+}
+
+model Period {
+  id        Int        @id
+  titleEl   String
+  titleSq   String
+  monuments Monument[]
+}
+
+model Location {
+  id        Int        @id
+  titleEl   String
+  titleSq   String
+  monuments Monument[]
+}
+
+model Metropolis {
+  id        Int        @id
+  titleEl   String
+  titleSq   String
+  monuments Monument[]
+}
+
+model Monument {
+  id             Int         @id
+  slug           String      @unique
+  titleEl        String
+  titleSq        String
+  textEl         String
+  textSq         String
+  isIntro        Boolean     @default(false)
+  lat            Float?
+  lng            Float?
+  coordPrecision String?
+  subcategoryId  Int
+  subcategory    Subcategory @relation(fields: [subcategoryId], references: [id])
+  periodId       Int?
+  period         Period?     @relation(fields: [periodId], references: [id])
+  locationId     Int?
+  location       Location?   @relation(fields: [locationId], references: [id])
+  metropolisId   Int?
+  metropolis     Metropolis? @relation(fields: [metropolisId], references: [id])
+  photos         Photo[]
+
+  @@index([subcategoryId])
+}
+
+model Photo {
+  id         Int      @id
+  monumentId Int
+  monument   Monument @relation(fields: [monumentId], references: [id], onDelete: Cascade)
+  file       String
+  rank       Int
+  captionEl  String
+  captionSq  String
+
+  @@index([monumentId])
+}

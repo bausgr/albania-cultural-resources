@@ -1,0 +1,54 @@
+@import "tailwindcss" source("../..");
+
+@theme {
+  --color-brand: #a32b27;
+  --color-brand-dark: #7c1f1c;
+  --color-brand-tint: #f7e9e6;
+  --color-paper: #faf7f2;
+  --color-ink: #211a18;
+  --color-muted: #5f5450;
+  --color-line: #e5ddd3;
+  --font-serif: "Noto Serif Variable", Georgia, serif;
+  --font-sans: "Source Sans 3 Variable", system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper font-sans text-ink text-[1.0625rem] leading-relaxed antialiased; }
+  h1, h2, h3 { @apply font-serif font-semibold leading-tight text-balance; }
+  a { @apply underline-offset-4; }
+  :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 3px; }
+  .on-brand :focus-visible { outline-color: #fff; }
+  button, select, summary { cursor: pointer; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+}
+
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-6 font-semibold no-underline transition-colors;
+}
+@utility card {
+  @apply overflow-hidden rounded-2xl border border-line bg-white;
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .eyebrow { @apply text-sm font-semibold tracking-[0.12em] uppercase text-brand; }
+  .btn-brand { @apply btn bg-brand text-white hover:bg-brand-dark; }
+  .btn-light { @apply btn bg-white text-brand-dark hover:bg-brand-tint; }
+  .chip { @apply inline-flex min-h-11 items-center rounded-full border border-line bg-white px-4 text-base font-semibold transition-colors hover:border-brand aria-pressed:border-brand aria-pressed:bg-brand aria-pressed:text-white; }
+  .card-link { @apply card block no-underline transition-shadow hover:shadow-lg; }
+  .photo { @apply aspect-[4/3] w-full object-cover; }
+  .pin { @apply block size-5 rounded-full border-[3px] border-white bg-brand shadow-md; }
+}
+
+.leaflet-container { font: inherit; background: #e9e4dc; }
+
+/* At in-between zoom levels, browsers leave hairlines between map tiles: overlap them by one pixel. */
+.leaflet-container img.leaflet-tile {
+  width: 257px !important;
+  height: 257px !important;
+  mix-blend-mode: normal;
+}

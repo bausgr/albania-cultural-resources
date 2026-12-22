@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Χάρτης · Πολιτιστικοί Πόροι της Αλβανίας</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/leaflet.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[2000] focus:rounded focus:bg-white focus:p-3 focus:text-brand-dark">Μετάβαση στο περιεχόμενο</a>
+<header class="on-brand bg-brand text-white">
+  <div class="wrap flex flex-wrap items-center gap-x-6 py-3">
+    <a href="home.html" class="flex min-h-11 items-center gap-3 no-underline">
+      <img src="logo.svg" alt="" width="48" height="48" class="rounded-md">
+      <span class="font-serif text-lg leading-tight font-semibold">Πολιτιστικοί Πόροι<br><span class="text-sm font-normal">της Αλβανίας</span></span>
+    </a>
+    <button id="menu-button" type="button" class="ml-auto min-h-11 rounded-lg border border-white/60 px-4 font-semibold md:hidden" aria-expanded="false" aria-controls="menu">Μενού</button>
+    <nav id="menu" aria-label="Κύρια πλοήγηση" class="hidden w-full md:ml-auto md:block md:w-auto">
+      <ul class="flex flex-col md:flex-row md:items-center md:gap-1">
+        <li><a href="home.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Αρχική</a></li><li><a href="category.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Κατηγορίες</a></li><li><a href="map.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark underline decoration-2" aria-current="page">Χάρτης</a></li><li><a href="credits.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Συντελεστές</a></li>
+        <li class="flex items-center gap-1 md:ml-4 md:border-l md:border-white/40 md:pl-4">
+          <span lang="el" aria-current="true" class="flex min-h-11 items-center rounded-full bg-white px-4 text-sm font-bold text-brand-dark">Ελληνικά</span>
+          <a href="#" lang="sq" hreflang="sq" class="flex min-h-11 items-center rounded-full px-4 text-sm font-bold no-underline hover:bg-brand-dark">Shqip</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap pt-10">
+  <h1 class="text-4xl">Πολιτιστικός χάρτης</h1>
+  <p class="mt-2 text-muted">Επιλέξτε κατηγορία και έπειτα ένα μνημείο από τη λίστα ή από τον χάρτη.</p>
+  <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Φίλτρο κατηγορίας">
+    <button type="button" class="chip" data-cat="" aria-pressed="true">Όλα</button>
+    <button type="button" class="chip" data-cat="2" aria-pressed="false">Οχυρωματικά μνημεία</button>
+    <button type="button" class="chip" data-cat="3" aria-pressed="false">Εκκλησίες</button>
+    <button type="button" class="chip" data-cat="4" aria-pressed="false">Μονές</button>
+    <button type="button" class="chip" data-cat="5" aria-pressed="false">Μουσεία</button>
+    <button type="button" class="chip" data-cat="6" aria-pressed="false">Αρχαία περίοδος</button>
+    <button type="button" class="chip" data-cat="9" aria-pressed="false">Γέφυρες</button>
+    <button type="button" class="chip" data-cat="10" aria-pressed="false">Μνημεία ισλαμικής λατρείας</button>
+  </div>
+  <p id="map-count" class="mt-4 font-semibold" role="status"></p>
+  <div class="mt-3 grid gap-5 lg:grid-cols-[2fr_3fr]">
+    <ul class="card order-2 max-h-[70svh] divide-y divide-line overflow-y-auto lg:order-1" aria-label="Μνημεία">
+    <li data-pin="1"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/1A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Απολλωνία</span><span class="block text-sm text-muted">Φιέρι</span></span></button></li>
+    <li data-pin="2"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/2A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Βουθρωτό</span><span class="block text-sm text-muted">Αγίοι Σαράντα</span></span></button></li>
+    <li data-pin="3"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/3A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Βυλλίδα</span><span class="block text-sm text-muted">Μαλακάστρα</span></span></button></li>
+    <li data-pin="60"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/60A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Γέφυρα Γκορίτσας</span><span class="block text-sm text-muted">Μπεράτ</span></span></button></li>
+    <li data-pin="61"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/61A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Γέφυρα Mesi</span><span class="block text-sm text-muted">Σκόδρα</span></span></button></li>
+    <li data-pin="81"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/81E.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Εθνικό Ιστορικό Μουσείο</span><span class="block text-sm text-muted">Τίρανα</span></span></button></li>
+    <li data-pin="65"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/65A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Κάστρο Αργυροκάστρου</span><span class="block text-sm text-muted">Αργυρόκαστρο</span></span></button></li>
+    <li data-pin="72"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/72A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Κάστρο Σκόδρας</span><span class="block text-sm text-muted">Σκόδρα</span></span></button></li>
+    <li data-pin="68"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/68A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Κάστρο της Κρούγιας</span><span class="block text-sm text-muted">Κρούγια</span></span></button></li>
+    <li data-pin="64"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/64A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Κάστρο του Μπεράτ</span><span class="block text-sm text-muted">Μπεράτ</span></span></button></li>
+    <li data-pin="71"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/71A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Κάστρο του Πόρτο Παλέρμο</span><span class="block text-sm text-muted">Χιμάρα</span></span></button></li>
+    <li data-pin="56"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/56A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Μολυβδένιο Τζαμί</span><span class="block text-sm text-muted">Σκόδρα</span></span></button></li>
+    <li data-pin="31"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/31A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Μοναστήρι Αρδενίτσας</span><span class="block text-sm text-muted">Λιούσνια</span></span></button></li>
+    <li data-pin="45"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/46A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Μοσχόπολη</span><span class="block text-sm text-muted">Κορυτσά</span></span></button></li>
+    <li data-pin="97"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/97A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Μουσείο Μεσαιωνικής Τέχνης</span><span class="block text-sm text-muted">Κορυτσά</span></span></button></li>
+    <li data-pin="17"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/17A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Ναός της Θεοτόκου, Λάμποβο</span><span class="block text-sm text-muted">Αργυρόκαστρο</span></span></button></li>
+    <li data-pin="55"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/55A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Τζαμί Ετχέμ Μπέη</span><span class="block text-sm text-muted">Τίρανα</span></span></button></li>
+    <li data-pin="10"><button type="button" class="flex min-h-14 w-full items-center gap-3 px-3 py-2 text-left hover:bg-brand-tint"><img src="assets/10A.jpg" alt="" loading="lazy" width="64" height="48" class="h-12 w-16 rounded-md object-cover"><span><span class="block font-semibold">Τρίκογχος ναός στο Lin</span><span class="block text-sm text-muted">Πόγραντετς</span></span></button></li>
+    </ul>
+    <div id="map" class="order-1 h-[60svh] rounded-2xl border border-line lg:order-2 lg:h-[70svh]" role="region" aria-label="Χάρτης της Αλβανίας με τα μνημεία. Η ίδια λίστα υπάρχει δίπλα στον χάρτη."></div>
+  </div>
+</div>
+<script type="application/json" id="pins">[{"id":"1","cat":"6","title":"Απολλωνία","lat":40.7239,"lng":19.4729,"district":"Φιέρι"},{"id":"2","cat":"6","title":"Βουθρωτό","lat":39.746,"lng":20.02,"district":"Αγίοι Σαράντα"},{"id":"3","cat":"6","title":"Βυλλίδα","lat":40.5406,"lng":19.7377,"district":"Μαλακάστρα"},{"id":"64","cat":"2","title":"Κάστρο του Μπεράτ","lat":40.7058,"lng":19.9522,"district":"Μπεράτ"},{"id":"65","cat":"2","title":"Κάστρο Αργυροκάστρου","lat":40.0757,"lng":20.1386,"district":"Αργυρόκαστρο"},{"id":"68","cat":"2","title":"Κάστρο της Κρούγιας","lat":41.5092,"lng":19.7944,"district":"Κρούγια"},{"id":"71","cat":"2","title":"Κάστρο του Πόρτο Παλέρμο","lat":40.0625,"lng":19.7914,"district":"Χιμάρα"},{"id":"72","cat":"2","title":"Κάστρο Σκόδρας","lat":42.0458,"lng":19.4933,"district":"Σκόδρα"},{"id":"10","cat":"3","title":"Τρίκογχος ναός στο Lin","lat":41.0647,"lng":20.6492,"district":"Πόγραντετς"},{"id":"17","cat":"3","title":"Ναός της Θεοτόκου, Λάμποβο","lat":40.1919,"lng":20.2747,"district":"Αργυρόκαστρο"},{"id":"45","cat":"3","title":"Μοσχόπολη","lat":40.6333,"lng":20.5889,"district":"Κορυτσά"},{"id":"31","cat":"4","title":"Μοναστήρι Αρδενίτσας","lat":40.8186,"lng":19.5925,"district":"Λιούσνια"},{"id":"81","cat":"5","title":"Εθνικό Ιστορικό Μουσείο","lat":41.329,"lng":19.818,"district":"Τίρανα"},{"id":"97","cat":"5","title":"Μουσείο Μεσαιωνικής Τέχνης","lat":40.6186,"lng":20.7808,"district":"Κορυτσά"},{"id":"60","cat":"9","title":"Γέφυρα Γκορίτσας","lat":40.7039,"lng":19.9461,"district":"Μπεράτ"},{"id":"61","cat":"9","title":"Γέφυρα Mesi","lat":42.1133,"lng":19.5758,"district":"Σκόδρα"},{"id":"55","cat":"10","title":"Τζαμί Ετχέμ Μπέη","lat":41.3275,"lng":19.8187,"district":"Τίρανα"},{"id":"56","cat":"10","title":"Μολυβδένιο Τζαμί","lat":42.0472,"lng":19.4939,"district":"Σκόδρα"}]</script>
+</main>
+<footer class="on-brand mt-20 bg-brand-dark text-white">
+  <div class="wrap flex flex-wrap items-center justify-between gap-4 py-8">
+    <p class="font-serif">Πολιτιστικοί Πόροι της Αλβανίας · <span lang="sq">Resurset Kulturore të Shqipërisë</span></p>
+    <a href="credits.html" class="flex min-h-11 items-center underline">Συντελεστές και φορείς</a>
+  </div>
+</footer>
+<script src="assets/leaflet.js"></script>
+<script src="mockup.js" type="module"></script>
+</body>
+</html>

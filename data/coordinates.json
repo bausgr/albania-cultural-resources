@@ -1,0 +1,674 @@
+{
+ "1": {
+  "lat": 40.72336,
+  "lng": 19.47183,
+  "precision": "exact",
+  "note": "OpenStreetMap: Parku Arkeologjik Apoloni, Rruga Aleksandria, Pojan"
+ },
+ "2": {
+  "lat": 39.74587,
+  "lng": 20.021,
+  "precision": "exact",
+  "note": "OpenStreetMap: Butrint, SH81, Xarrë"
+ },
+ "3": {
+  "lat": 40.54304,
+  "lng": 19.73754,
+  "precision": "exact",
+  "note": "OpenStreetMap: Byllis, Rruga Hekal - Poçem, Mollaj"
+ },
+ "4": {
+  "lat": 41.31212,
+  "lng": 19.445,
+  "precision": "exact",
+  "note": "OpenStreetMap: Amfiteatri i Durrësit, Rruga Sotir Noka, Durrës"
+ },
+ "6": {
+  "lat": 41.30233,
+  "lng": 19.50968,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Arapaj, Rashbull, Bashkia Durrës"
+ },
+ "7": {
+  "lat": 39.7461,
+  "lng": 20.0199,
+  "precision": "approximate",
+  "note": "Estimate: inside the Butrint site"
+ },
+ "8": {
+  "lat": 39.7468,
+  "lng": 20.0194,
+  "precision": "approximate",
+  "note": "Estimate: inside the Butrint site"
+ },
+ "9": {
+  "lat": 40.54504,
+  "lng": 19.73754,
+  "precision": "approximate",
+  "note": "OpenStreetMap: Byllis, Rruga Hekal - Poçem, Mollaj; moved about 200 m so it does not hide pin 3"
+ },
+ "10": {
+  "lat": 41.0647,
+  "lng": 20.6492,
+  "precision": "approximate",
+  "note": "Estimate: Lin village"
+ },
+ "11": {
+  "lat": 41.3275,
+  "lng": 19.8187,
+  "precision": "approximate",
+  "note": "Estimate: Tirana centre"
+ },
+ "13": {
+  "lat": 40.7079,
+  "lng": 19.9436,
+  "precision": "approximate",
+  "note": "Estimate: Berat castle quarter"
+ },
+ "14": {
+  "lat": 40.70787,
+  "lng": 19.94443,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kisha e Shën Triadhës, Rruga Lagje Kala, Kalaja e Beratit"
+ },
+ "15": {
+  "lat": 40.7052,
+  "lng": 19.9478,
+  "precision": "approximate",
+  "note": "Estimate: below Berat castle"
+ },
+ "16": {
+  "lat": 40.27185,
+  "lng": 20.30269,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Kosinë, Qendër Piskovë, Bashkia Përmet"
+ },
+ "17": {
+  "lat": 40.1889,
+  "lng": 20.2736,
+  "precision": "approximate",
+  "note": "Estimate: Labovë e Kryqit village"
+ },
+ "18": {
+  "lat": 40.7229,
+  "lng": 19.4742,
+  "precision": "approximate",
+  "note": "Estimate: at the Apollonia site"
+ },
+ "19": {
+  "lat": 40.60613,
+  "lng": 20.80112,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Mborje, Drenovë, Bashkia Korçë"
+ },
+ "20": {
+  "lat": 39.9117,
+  "lng": 20.0961,
+  "precision": "approximate",
+  "note": "Estimate: Mesopotam village"
+ },
+ "21": {
+  "lat": 40.7903,
+  "lng": 19.9342,
+  "precision": "approximate",
+  "note": "Estimate: Perondi village, Kuçovë"
+ },
+ "22": {
+  "lat": 39.96701,
+  "lng": 20.3132,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Peshkëpi e Sipërme, Dropull i Poshtëm, Bashkia Dropull"
+ },
+ "23": {
+  "lat": 40.51728,
+  "lng": 19.40278,
+  "precision": "exact",
+  "note": "OpenStreetMap: Manastiri i Shën Marisë të Zvërnecit, Rruga Manastirit, Çobenjt (Zvërnec)"
+ },
+ "25": {
+  "lat": 40.8,
+  "lng": 20.945,
+  "precision": "approximate",
+  "note": "Estimate: Great Prespa shore"
+ },
+ "26": {
+  "lat": 40.791,
+  "lng": 20.93,
+  "precision": "approximate",
+  "note": "Estimate: Great Prespa shore"
+ },
+ "27": {
+  "lat": 40.81,
+  "lng": 20.92,
+  "precision": "approximate",
+  "note": "Estimate: Great Prespa shore"
+ },
+ "28": {
+  "lat": 40.7931,
+  "lng": 20.93385,
+  "precision": "exact",
+  "note": "OpenStreetMap: Ishulli i Maligradit, Diellas, Bashkia Pustec"
+ },
+ "31": {
+  "lat": 40.81852,
+  "lng": 19.5927,
+  "precision": "exact",
+  "note": "OpenStreetMap: Manastiri i Ardenicës, SH67, Kolonjë"
+ },
+ "32": {
+  "lat": 39.84579,
+  "lng": 20.03549,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Çukë, Sarandë, Bashkia Sarandë"
+ },
+ "33": {
+  "lat": 39.99728,
+  "lng": 20.19862,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Dhuvjan, Dropull i Poshtëm, Bashkia Dropull"
+ },
+ "34": {
+  "lat": 40.01803,
+  "lng": 20.19074,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Goranxi, Dropull i Poshtëm, Bashkia Dropull"
+ },
+ "35": {
+  "lat": 39.93127,
+  "lng": 19.94982,
+  "precision": "exact",
+  "note": "OpenStreetMap: Manastiri i Shën Mërisë (Kakome), SH8, Qopek (Nivicë-Bubar)"
+ },
+ "36": {
+  "lat": 40.88642,
+  "lng": 20.50074,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Llëngë, Trebinjë, Bashkia Pogradec"
+ },
+ "37": {
+  "lat": 40.05497,
+  "lng": 19.83039,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Qeparo, Himarë, Bashkia Himarë"
+ },
+ "38": {
+  "lat": 41.1243,
+  "lng": 20.0455,
+  "precision": "approximate",
+  "note": "Estimate: Shijon, west of Elbasan"
+ },
+ "39": {
+  "lat": 40.50021,
+  "lng": 20.54825,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Vithkuq, Bashkia Korçë, Qarku i Korçës"
+ },
+ "40": {
+  "lat": 40.115,
+  "lng": 19.745,
+  "precision": "approximate",
+  "note": "Estimate: Himarë old town"
+ },
+ "41": {
+  "lat": 40.21892,
+  "lng": 20.35606,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Leusë, Petran, Bashkia Përmet"
+ },
+ "42": {
+  "lat": 39.91754,
+  "lng": 20.28899,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Zervat, Dropull i Sipërm, Bashkia Dropull"
+ },
+ "43": {
+  "lat": 40.84588,
+  "lng": 19.50755,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Libofshë, Bashkia Fier, Qarku i Fierit"
+ },
+ "44": {
+  "lat": 39.99013,
+  "lng": 20.2861,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Vrahogoranxi, Dropull i Poshtëm, Bashkia Dropull"
+ },
+ "45": {
+  "lat": 40.6332,
+  "lng": 20.59061,
+  "precision": "exact",
+  "note": "OpenStreetMap: Voskopojë, Bashkia Korçë, Qarku i Korçës"
+ },
+ "46": {
+  "lat": 40.64563,
+  "lng": 20.60278,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Manastiri i Shën Gjon Pagëzorit, Rruga Nektar Terpo, Voskopojë"
+ },
+ "47": {
+  "lat": 40.66268,
+  "lng": 20.59273,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Kisha e Shën Mërisë, Rruga Nektar Terpo, Voskopojë"
+ },
+ "48": {
+  "lat": 40.63161,
+  "lng": 20.58907,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kisha e Shën Kollit, Rruga Rilindja Voskopojare, Voskopojë"
+ },
+ "49": {
+  "lat": 40.62912,
+  "lng": 20.58701,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kisha e Shën Mëhillit, Rruga Shen Kolli, Voskopojë"
+ },
+ "50": {
+  "lat": 40.63817,
+  "lng": 20.58999,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kisha e Shën Thanasit, Rruga Nektar Terpo, Voskopojë"
+ },
+ "52": {
+  "lat": 40.705,
+  "lng": 19.952,
+  "precision": "approximate",
+  "note": "Estimate: Berat centre"
+ },
+ "53": {
+  "lat": 40.61587,
+  "lng": 20.77541,
+  "precision": "exact",
+  "note": "OpenStreetMap: Xhamia e Iljaz Mirahorit, Rruga Floresha Myteveli, Korçë"
+ },
+ "54": {
+  "lat": 40.4707,
+  "lng": 19.4912,
+  "precision": "approximate",
+  "note": "Estimate: Vlorë old centre"
+ },
+ "55": {
+  "lat": 41.3278,
+  "lng": 19.81933,
+  "precision": "exact",
+  "note": "OpenStreetMap: Xhamia e Et'hem Beut, 1, Sheshi Skënderbej"
+ },
+ "56": {
+  "lat": 42.04648,
+  "lng": 19.49944,
+  "precision": "exact",
+  "note": "OpenStreetMap: Xhamia e Plumbit, 1, Rruga Tabakeve"
+ },
+ "57": {
+  "lat": 41.04592,
+  "lng": 19.75058,
+  "precision": "exact",
+  "note": "OpenStreetMap: Sahati i Peqinit, Rruga Beklehem, Peqin"
+ },
+ "58": {
+  "lat": 41.18388,
+  "lng": 19.56224,
+  "precision": "exact",
+  "note": "OpenStreetMap: Xhamia Kubelie, Rruga Tabakëve, Kavajë"
+ },
+ "59": {
+  "lat": 41.5075,
+  "lng": 19.7945,
+  "precision": "approximate",
+  "note": "Estimate: inside Krujë castle"
+ },
+ "60": {
+  "lat": 40.70321,
+  "lng": 19.94463,
+  "precision": "exact",
+  "note": "OpenStreetMap: Ura e Goricës, Mangalem, Berat"
+ },
+ "61": {
+  "lat": 42.11449,
+  "lng": 19.57515,
+  "precision": "exact",
+  "note": "OpenStreetMap: Ura e Mesit, Boks, Postribë"
+ },
+ "62": {
+  "lat": 41.32642,
+  "lng": 19.82605,
+  "precision": "exact",
+  "note": "OpenStreetMap: Ura e Tabakëve, Qyteti Studenti, Njësia Bashkiake Nr. 2"
+ },
+ "63": {
+  "lat": 41.17061,
+  "lng": 20.26206,
+  "precision": "exact",
+  "note": "OpenStreetMap: Ura e Kamares, Polis, Bashkia Librazhd"
+ },
+ "64": {
+  "lat": 40.70807,
+  "lng": 19.94553,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Beratit, Berat, Bashkia Berat"
+ },
+ "65": {
+  "lat": 40.07323,
+  "lng": 20.14001,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Gjirokastrës, Rruga Ismail Kadare, Gjirokastër"
+ },
+ "66": {
+  "lat": 41.3103,
+  "lng": 19.44621,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Durrësit, Rruga Kont Urani, Durrës"
+ },
+ "67": {
+  "lat": 41.11332,
+  "lng": 20.08163,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Elbasanit, Bulevardi Aqif Pasha, Elbasan"
+ },
+ "68": {
+  "lat": 41.50689,
+  "lng": 19.79393,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Krujës, Krujë, Bashkia Krujë"
+ },
+ "69": {
+  "lat": 41.78369,
+  "lng": 19.64992,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Lezhës, Lezhë, Bashkia Lezhë"
+ },
+ "70": {
+  "lat": 41.25485,
+  "lng": 19.85458,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Petrelës, Petrelë, Hukati (Mulleti)"
+ },
+ "71": {
+  "lat": 40.06218,
+  "lng": 19.79071,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Porto Palermos, Rruga Vangjel Zoto, Himarë"
+ },
+ "72": {
+  "lat": 42.04653,
+  "lng": 19.49391,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Rozafës, 10 Korriku, Lagjja 4"
+ },
+ "73": {
+  "lat": 40.29897,
+  "lng": 20.02137,
+  "precision": "exact",
+  "note": "OpenStreetMap: Kalaja e Tepelenës, Shullaz, Tepelenë"
+ },
+ "74": {
+  "lat": 39.7429,
+  "lng": 20.0207,
+  "precision": "approximate",
+  "note": "Estimate: Vivari channel, Butrint"
+ },
+ "76": {
+  "lat": 40.70186,
+  "lng": 19.95808,
+  "precision": "exact",
+  "note": "OpenStreetMap: Berat, Bashkia Berat, Qarku i Beratit"
+ },
+ "77": {
+  "lat": 40.07709,
+  "lng": 20.13934,
+  "precision": "exact",
+  "note": "OpenStreetMap: Gjirokastër, Bashkia Gjirokastër, Qarku i Gjirokastrës"
+ },
+ "78": {
+  "lat": 40.6159,
+  "lng": 20.77722,
+  "precision": "exact",
+  "note": "OpenStreetMap: Korçë, Bashkia Korçë, Qarku i Korçës"
+ },
+ "79": {
+  "lat": 41.50979,
+  "lng": 19.79422,
+  "precision": "exact",
+  "note": "OpenStreetMap: Pazari i Krujës, Pazari Vjeter, Krujë"
+ },
+ "80": {
+  "lat": 40.61718,
+  "lng": 20.77493,
+  "precision": "exact",
+  "note": "OpenStreetMap: Pazari i Korçës, Korçë, Bashkia Korçë"
+ },
+ "81": {
+  "lat": 41.32943,
+  "lng": 19.81667,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Historik Kombëtar, 7, Sheshi Skënderbej"
+ },
+ "82": {
+  "lat": 41.31826,
+  "lng": 19.82189,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Arkeologjik i Tiranës, 3, Sheshi Nënë Tereza"
+ },
+ "83": {
+  "lat": 41.32563,
+  "lng": 19.82025,
+  "precision": "exact",
+  "note": "OpenStreetMap: Galeria Kombëtare e Arteve, Bulevardi Dëshmorët e Kombit, Njësia Bashkiake Nr. 2"
+ },
+ "84": {
+  "lat": 41.31155,
+  "lng": 19.44024,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Arkeologjik Durrës, Rruga Taulantia, Durrës"
+ },
+ "85": {
+  "lat": 41.3125,
+  "lng": 19.4455,
+  "precision": "approximate",
+  "note": "Estimate: Durrës centre"
+ },
+ "86": {
+  "lat": 41.50746,
+  "lng": 19.79407,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Historik Kombëtar \"Gjergj Kastriot Skëndërbeu\", Kalasë, Krujë"
+ },
+ "87": {
+  "lat": 41.5067,
+  "lng": 19.79371,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Kombëtar Etnografik, Tanush Topiaj Square, Krujë"
+ },
+ "88": {
+  "lat": 41.783,
+  "lng": 19.6441,
+  "precision": "approximate",
+  "note": "Estimate: Lezhë centre"
+ },
+ "89": {
+  "lat": 42.06929,
+  "lng": 19.50925,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Historik i Shkodrës, 32, Rruga Oso Kuka"
+ },
+ "90": {
+  "lat": 40.4522,
+  "lng": 19.48527,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Kombëtar i Pavarësisë, 9401, Rruga Hektor Shyti"
+ },
+ "91": {
+  "lat": 40.7232,
+  "lng": 19.4722,
+  "precision": "approximate",
+  "note": "Estimate: at the Apollonia site"
+ },
+ "92": {
+  "lat": 39.7459,
+  "lng": 20.0206,
+  "precision": "approximate",
+  "note": "Estimate: inside the Butrint site"
+ },
+ "93": {
+  "lat": 40.70896,
+  "lng": 19.94525,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Kombëtar Ikonografik Onufri, Rruga Lagje Kala, Kalaja e Beratit"
+ },
+ "94": {
+  "lat": 40.70767,
+  "lng": 19.95039,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Kombëtar Etnografik Berat, Rruga Andrea Tavanxhiu, Mangalem"
+ },
+ "95": {
+  "lat": 41.11212,
+  "lng": 20.08313,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Etnografik, Rruga Sul Misiri, Elbasan"
+ },
+ "96": {
+  "lat": 40.0743,
+  "lng": 20.1386,
+  "precision": "approximate",
+  "note": "Estimate: inside Gjirokastër castle"
+ },
+ "97": {
+  "lat": 40.61235,
+  "lng": 20.78671,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Kombëtar i Artit Mesjetar, 59, Bulevardi Fan Noli"
+ },
+ "98": {
+  "lat": 40.61667,
+  "lng": 20.77983,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Kombëtar i Arsimit, Shëtitorja Shën Gjergji, Korçë"
+ },
+ "99": {
+  "lat": 40.61528,
+  "lng": 20.78146,
+  "precision": "exact",
+  "note": "OpenStreetMap: Muzeu Arkeologjik Korçë, Rruga Mihal Grameno, Korçë"
+ },
+ "100": {
+  "lat": 40.6172,
+  "lng": 20.7785,
+  "precision": "approximate",
+  "note": "Estimate: Korçë centre"
+ },
+ "101": {
+  "lat": 41.32653,
+  "lng": 19.82042,
+  "precision": "exact",
+  "note": "OpenStreetMap: Teatri Kombëtar, Njësia Bashkiake Nr. 2, Tiranë"
+ },
+ "102": {
+  "lat": 41.329,
+  "lng": 19.81931,
+  "precision": "exact",
+  "note": "OpenStreetMap: Teatri Kombëtar i Operas dhe Baletit, Sheshi Skënderbej, Tregu Çam"
+ },
+ "103": {
+  "lat": 41.3295,
+  "lng": 19.8187,
+  "precision": "approximate",
+  "note": "Estimate: Tirana centre; moved about 200 m so it does not hide pin 11"
+ },
+ "105": {
+  "lat": 41.3262,
+  "lng": 19.8196,
+  "precision": "approximate",
+  "note": "Estimate: Tirana centre"
+ },
+ "106": {
+  "lat": 41.11304,
+  "lng": 20.08385,
+  "precision": "exact",
+  "note": "OpenStreetMap: Teatri Skampa, Bulevardi Aqif Pasha, Elbasan"
+ },
+ "107": {
+  "lat": 40.61866,
+  "lng": 20.77677,
+  "precision": "exact",
+  "note": "OpenStreetMap: Teatri \"Andon Zako Çajupi\", Sheshi i Teatrit, Korçë"
+ },
+ "108": {
+  "lat": 42.06889,
+  "lng": 19.51104,
+  "precision": "exact",
+  "note": "OpenStreetMap: Teatri Migjeni, 1, Sheshi Demokracia"
+ },
+ "109": {
+  "lat": 40.46489,
+  "lng": 19.49068,
+  "precision": "exact",
+  "note": "OpenStreetMap: Teatri Petro Marko, Rruga Sulejman Delvina, Vlorë"
+ },
+ "110": {
+  "lat": 40.72438,
+  "lng": 19.55711,
+  "precision": "exact",
+  "note": "OpenStreetMap: Teatri Bylis, 4, Ramiz Aranitasi"
+ },
+ "114": {
+  "lat": 40.865,
+  "lng": 19.57,
+  "precision": "approximate",
+  "note": "Estimate: Kolkondas area, Fier"
+ },
+ "115": {
+  "lat": 41.68488,
+  "lng": 20.42871,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Peshkopi, Bashkia Dibër, Qarku i Dibrës"
+ },
+ "116": {
+  "lat": 42.19584,
+  "lng": 20.41625,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Krumë, Bashkia Has, Qarku i Kukësit"
+ },
+ "117": {
+  "lat": 41.61043,
+  "lng": 20.01307,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Burrel, Bashkia Mat, Qarku i Dibrës"
+ },
+ "118": {
+  "lat": 42.35765,
+  "lng": 20.0753,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Bajram Curri, Bashkia Tropojë, Qarku i Kukësit"
+ },
+ "119": {
+  "lat": 41.62002,
+  "lng": 20.46981,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Herbel, Maqellarë, Bashkia Dibër"
+ },
+ "120": {
+  "lat": 41.76495,
+  "lng": 19.7808,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Kisha e Manastirit te Rubikut, Mariane Graf, Bulshizë"
+ },
+ "121": {
+  "lat": 42.094,
+  "lng": 19.825,
+  "precision": "approximate",
+  "note": "Estimate: Koman"
+ },
+ "122": {
+  "lat": 41.55,
+  "lng": 20.08,
+  "precision": "approximate",
+  "note": "Estimate: Mat valley, position unsure"
+ },
+ "123": {
+  "lat": 41.57953,
+  "lng": 20.46415,
+  "precision": "approximate",
+  "note": "Village or nearby match in OpenStreetMap: Burim, Maqellarë, Bashkia Dibër"
+ }
+}

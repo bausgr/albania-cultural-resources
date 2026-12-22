@@ -1,0 +1,21 @@
+node_modules
+dist
+.nuxt
+.output
+.data
+.env*
+!.env.example
+.vercel
+server/generated
+test-results
+playwright-report
+# Database export and local review page
+data/source
+data/review.html
+# Mockup copies of photos and libraries
+design/assets
+.playwright-mcp
+# Local Claude Code settings
+.claude
+# Local assistant notes, not published
+CLAUDE.md

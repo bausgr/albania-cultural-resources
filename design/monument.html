@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Απολλωνία · Πολιτιστικοί Πόροι της Αλβανίας</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/leaflet.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[2000] focus:rounded focus:bg-white focus:p-3 focus:text-brand-dark">Μετάβαση στο περιεχόμενο</a>
+<header class="on-brand bg-brand text-white">
+  <div class="wrap flex flex-wrap items-center gap-x-6 py-3">
+    <a href="home.html" class="flex min-h-11 items-center gap-3 no-underline">
+      <img src="logo.svg" alt="" width="48" height="48" class="rounded-md">
+      <span class="font-serif text-lg leading-tight font-semibold">Πολιτιστικοί Πόροι<br><span class="text-sm font-normal">της Αλβανίας</span></span>
+    </a>
+    <button id="menu-button" type="button" class="ml-auto min-h-11 rounded-lg border border-white/60 px-4 font-semibold md:hidden" aria-expanded="false" aria-controls="menu">Μενού</button>
+    <nav id="menu" aria-label="Κύρια πλοήγηση" class="hidden w-full md:ml-auto md:block md:w-auto">
+      <ul class="flex flex-col md:flex-row md:items-center md:gap-1">
+        <li><a href="home.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Αρχική</a></li><li><a href="category.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Κατηγορίες</a></li><li><a href="map.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Χάρτης</a></li><li><a href="credits.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Συντελεστές</a></li>
+        <li class="flex items-center gap-1 md:ml-4 md:border-l md:border-white/40 md:pl-4">
+          <span lang="el" aria-current="true" class="flex min-h-11 items-center rounded-full bg-white px-4 text-sm font-bold text-brand-dark">Ελληνικά</span>
+          <a href="#" lang="sq" hreflang="sq" class="flex min-h-11 items-center rounded-full px-4 text-sm font-bold no-underline hover:bg-brand-dark">Shqip</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap pt-10">
+  <nav aria-label="Διαδρομή" class="text-sm"><a href="home.html">Αρχική</a> <span aria-hidden="true">/</span> <a href="category.html">Αρχαία περίοδος</a> <span aria-hidden="true">/</span> <span aria-current="page">Απολλωνία</span></nav>
+  <p class="eyebrow mt-6">Αρχαιολογικοί χώροι</p>
+  <h1 class="mt-2 text-4xl sm:text-5xl">Απολλωνία</h1>
+  <div class="mt-8 grid gap-10 lg:grid-cols-[minmax(0,530px)_1fr]">
+    <div class="lg:order-1">
+      <figure class="card">
+        <img id="main-photo" src="assets/1A.jpg" alt="Απολλωνία: Είσοδος της πόλης" width="530" height="397" class="photo">
+        <figcaption class="flex items-center justify-between gap-3 p-3">
+          <button type="button" id="prev" class="chip" aria-label="Προηγούμενη φωτογραφία">&#8592;</button>
+          <span class="text-center" aria-live="polite"><span id="caption" class="block font-semibold">Είσοδος της πόλης</span><span id="counter" class="text-sm text-muted">1 / 8</span></span>
+          <button type="button" id="next" class="chip" aria-label="Επόμενη φωτογραφία">&#8594;</button>
+        </figcaption>
+      </figure>
+      <ul class="mt-3 grid grid-cols-4 gap-2">
+      <li><button type="button" data-photo="assets/1A.jpg" data-caption="Είσοδος της πόλης" data-alt="Απολλωνία: Είσοδος της πόλης" aria-pressed="true" aria-label="Είσοδος της πόλης" class="block w-full overflow-hidden rounded-lg border-[3px] border-transparent aria-pressed:border-brand"><img src="assets/1A.jpg" alt="" loading="lazy" class="photo"></button></li>
+      <li><button type="button" data-photo="assets/1B.jpg" data-caption="Στοά" data-alt="Απολλωνία: Στοά" aria-pressed="false" aria-label="Στοά" class="block w-full overflow-hidden rounded-lg border-[3px] border-transparent aria-pressed:border-brand"><img src="assets/1B.jpg" alt="" loading="lazy" class="photo"></button></li>
+      <li><button type="button" data-photo="assets/1C.jpg" data-caption="Ωδείο" data-alt="Απολλωνία: Ωδείο" aria-pressed="false" aria-label="Ωδείο" class="block w-full overflow-hidden rounded-lg border-[3px] border-transparent aria-pressed:border-brand"><img src="assets/1C.jpg" alt="" loading="lazy" class="photo"></button></li>
+      <li><button type="button" data-photo="assets/1D.jpg" data-caption="Οβελίσκος" data-alt="Απολλωνία: Οβελίσκος" aria-pressed="false" aria-label="Οβελίσκος" class="block w-full overflow-hidden rounded-lg border-[3px] border-transparent aria-pressed:border-brand"><img src="assets/1D.jpg" alt="" loading="lazy" class="photo"></button></li>
+      <li><button type="button" data-photo="assets/1E.jpg" data-caption="Μνημείο Αγωνοθετών" data-alt="Απολλωνία: Μνημείο Αγωνοθετών" aria-pressed="false" aria-label="Μνημείο Αγωνοθετών" class="block w-full overflow-hidden rounded-lg border-[3px] border-transparent aria-pressed:border-brand"><img src="assets/1E.jpg" alt="" loading="lazy" class="photo"></button></li>
+      <li><button type="button" data-photo="assets/1F.jpg" data-caption="Νυμφαίο" data-alt="Απολλωνία: Νυμφαίο" aria-pressed="false" aria-label="Νυμφαίο" class="block w-full overflow-hidden rounded-lg border-[3px] border-transparent aria-pressed:border-brand"><img src="assets/1F.jpg" alt="" loading="lazy" class="photo"></button></li>
+      <li><button type="button" data-photo="assets/1G.jpg" data-caption="Τμήμα ψηφιδωτού" data-alt="Απολλωνία: Τμήμα ψηφιδωτού" aria-pressed="false" aria-label="Τμήμα ψηφιδωτού" class="block w-full overflow-hidden rounded-lg border-[3px] border-transparent aria-pressed:border-brand"><img src="assets/1G.jpg" alt="" loading="lazy" class="photo"></button></li>
+      <li><button type="button" data-photo="assets/1H.jpg" data-caption="Μονομαχία Αχιλλέα, ψηφιδωτό" data-alt="Απολλωνία: Μονομαχία Αχιλλέα, ψηφιδωτό" aria-pressed="false" aria-label="Μονομαχία Αχιλλέα, ψηφιδωτό" class="block w-full overflow-hidden rounded-lg border-[3px] border-transparent aria-pressed:border-brand"><img src="assets/1H.jpg" alt="" loading="lazy" class="photo"></button></li>
+      </ul>
+      <dl class="card mt-6 grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 p-5">
+        <dt class="font-semibold">Κατηγορία</dt><dd>Αρχαία περίοδος</dd>
+        <dt class="font-semibold">Περίοδος</dt><dd>Αρχαία</dd>
+        <dt class="font-semibold">Περιοχή</dt><dd>Φιέρι</dd>
+      </dl>
+      <div id="mini-map" data-lat="40.7239" data-lng="19.4729" data-title="Απολλωνία" class="mt-6 h-64 rounded-2xl border border-line" role="region" aria-label="Θέση της Απολλωνίας στον χάρτη"></div>
+    </div>
+    <div class="max-w-prose lg:order-2"><p class="mt-4">Η Απολλωνία βρίσκεται σε απόσταση 10 χιλιομέτρων από την πόλη Fieri. Παρότι απέχει 8 χιλιόμετρα από τη θάλασσα, η πόλη αυτή διέθετε λιμάνι που τη συνέδεε με τη θάλασσα μέσω του ποταμού Αώου, ο οποίος την εποχή εκείνη περνούσε δίπλα στην πόλη και επέτρεπε στα πλοία να προσαράζουν σε απόσταση 2 χιλιομέτρων από τα τείχη της.</p>
+<h2 class="mt-8 text-2xl">Ιστορία</h2>
+<p class="mt-4">Η Απολλωνία ιδρύθηκε το έτος 588 π.Χ. από κερκυραίους και κορίνθιους αποίκους. Το 314 π.Χ. κατελήφθη από τον βασιλιά της Μακεδονίας Κάσσανδρο, ο οποίος εγκατέστησε στην πόλη στρατιωτική φρουρά. Αργότερα περνάει στην κατοχή του βασιλιά Πύρρου της Ηπείρου, μέχρι το 272 π.Χ.</p>
+<p class="mt-4">Το έτος 200 π.Χ. η πόλη καταλαμβάνεται από τους Ρωμαίους. Ο Αύγουστος, που είχε σπουδάσει ρητορική τέχνη στην Απολλωνία, σε ανταπόδοση της βοήθειας που η πόλη αυτή του προσέφερε για να λάβει την εξουσία, της έδωσε καθεστώς αυτονομίας, διαφορετικά από άλλες σημαντικές πόλεις της σημερινής αλβανικής επικράτειας, όπως η Σκόδρα, το Βουθρωτό, το Δυρράχιο κτλ., που μετατράπηκαν σε ρωμαϊκές αποικίες κατά τα χρόνια της διακυβέρνησής του.</p>
+<p class="mt-4">Ο Ιεροκλής, τον 6ο μ.Χ. αι., αναφέρει την Απολλωνία ως μια από τις οκτώ σημαντικότερες πόλεις της Νέας Ηπείρου, όμως κατά την περίοδο αυτή η Απολλωνία παρήκμαζε και ζούσε με τις μνήμες της αλλοτινής της αίγλης. Τον 6ο μ.Χ. αιώνα παύει να είναι επισκοπικό κέντρο, μιας και η έδρα του μεταφέρεται  στη Βύλλιδα. Έκτοτε η Απολλωνία δεν αναφέρεται πια από ιστορικές πηγές.</p>
+<h2 class="mt-8 text-2xl">Μνημεία</h2>
+<h2 class="mt-8 text-2xl">Οχυρωματικά έργα</h2>
+<p class="mt-4">Η πόλη της Απολλωνίας καταλάμβανε έκταση 1300 στρεμμάτων. Το εξωτερικό τείχος της πόλης είχε μήκος 4500 μ, ενώ στο εσωτερικό του βρίσκονται τρεις σειρές από διαχωριστικά τείχη. Από τις ανασκαφές διαπιστώθηκε ότι κατά την ελληνιστική περίοδο έγινε η μαζική ανακατασκευή των αμυντικών τειχών. Η περίοδος αυτή συμπίπτει και με την εποχή ακμής της πόλης, όταν χτίζονται πολλά από τα κυριότερα μνημεία της.   Τα τείχη, φάρδους 2,4 μ,  είναι κατασκευασμένα είτε με πέτρες είτε με τούβλα. Οι πέτρες για την κατασκευή των αρχαίων τειχών μεταφέρονταν με πλοία από τα βουνά του Καραμπουρνού. Το τείχος σχημάτιζε πολλές ορθογώνιες στροφές, σπανιότερα ορθογώνιους ή κυκλικούς πύργους, μικρές εισόδους που διευκόλυναν τον ελιγμό σε περίπτωση πολιορκίας, καθώς και τις πύλες της πόλης.</p>
+<h2 class="mt-8 text-2xl">Η στοά</h2>
+<p class="mt-4">Η στοά κατέχει κεντρική θέση στην πόλη της Απολλωνίας, απ’ όπου είναι ορατή η όμορφη θέα της πόλης και της πεδιάδας που απλωνόταν μπροστά της μέχρι τη θάλασσα. Είναι χτισμένη σε μια μικρή πλατεία στους πρόποδες της ακρόπολης, με θέα στο γραφικό τοπίο της Απολλωνίας. Από τη στοά έχουν διασωθεί μια σειρά από ημικυκλικές κόγχες, στις οποίες τοποθετούνταν μαρμάρινα αγάλματα, καθώς και οι βάσεις δύο σειρών από κίονες και πεσσούς που στήριζαν τη στέγη. Τα κιονόκρανα είναι ιωνικού ρυθμού.</p>
+<p class="mt-4">Η Στοά της Απολλωνίας πρέπει να χτίστηκε κατά την ελληνιστική περίοδο, ίσως τον 3ο π.Χ. αιώνα.</p>
+<h2 class="mt-8 text-2xl">Το θέατρο</h2>
+<p class="mt-4">Η Απολλωνία διαθέτει το πιο μεγάλο θέατρο που έχει εντοπιστεί μέχρι σήμερα σε αρχαίες πόλεις. Βρίσκεται στη βόρεια πλαγιά του λόφου της πόλης. Από το θέατρο έχει ανασκαφεί τμήμα της σκηνής, της οποίας η πρόσοψη ήταν διαμορφωμένη σε ιωνικό ρυθμό. Τα καθίσματά του έχουν ύψος 0.40 μ και φάρδος 0.75 – 0.85 μ. Τα πέτρινα στοιχεία του θεάτρου έχουν από καιρό αφαιρεθεί, διατηρείται ωστόσο το σχήμα του πάνω στο έδαφος καθώς και μέρος των στοιχείων αυτών.</p>
+<h2 class="mt-8 text-2xl">Οι ναοί</h2>
+<p class="mt-4">Στην Απολλωνία διασώζονται τα ίχνη ενός από τους αρχαιότερους ναούς, εκείνου της Αρτέμιδος, που βρισκόταν στο ψηλότερο σημείο της πόλης.  Από το ναό αυτό απέμειναν μέρος των περιμετρικών τειχών και ο θριγκός. Ο ναός ήταν δωρικού ρυθμού. Από την ζωφόρο σώζεται ένα απόσπασμα, που παριστάνει τρεις οπλίτες την ώρα που ετοιμάζονται να παλέψουν με μια αμαζόνα. Με βάση την τεχνοτροπία της ζωφόρου ο ναός χρονολογείται τον 6-5ο αι. π.Χ. της αρχαϊκής περιόδου. Από τα εναπομείναντα ίχνη αντιλαμβανόμαστε πως η ζωφόρος, οι ακροκέραμοι και οι σίμες  ήταν χρωματισμένα.</p>
+<p class="mt-4">Ένας άλλος ναός είναι ο ονομαζόμενος ναός με τη στήλη (αλβ. Shtyllasi), επειδή έχει διασωθεί μόνο μία από στήλες του. Μέχρι τα μέσα του 19ου αιώνα διακρίνονταν ξεκάθαρα τα ίχνη του ναού στο έδαφος, σε βαθμό που μπορούσε να γίνει μια εικονική αναπαράστασή του. Ανήκε στον τύπο με περιστύλιο, με διαστάσεις 27x44 μ. και με 11x6 μ. κολόνες δωρικού ρυθμού.  Το ύψος της μοναδικής κολόνας που απέμεινε φτάνει στα 6,60 μ και η διάμετρος στα 1,40 μ.</p>
+<h2 class="mt-8 text-2xl">Νυμφαίο</h2>
+<p class="mt-4">Εκτός από τη χρήση των πηγαδιών, για την προμήθεια της πόλης με πόσιμο νερό, κατασκευάστηκε και ένα μεγαλοπρεπές έργο, χαρακτηριστικό στο είδος του, γνωστό ως Νυμφαίο της Απολλωνίας.</p>
+<p class="mt-4">Το Νυμφαίο βρίσκεται εντός των τειχών της πόλης, βορειοδυτικά της ακρόπολης.</p>
+<p class="mt-4">Χτισμένο τον 3ο-2ο αι. π.Χ., εκτός του ότι εξασφάλιζε ένα μόνιμο απόθεμα νερού, αποτελούσε και ένα τόσο εντυπωσιακό μνημείο της πόλης. Είναι χτισμένο στο κάτω μέρος της πλαγιάς ενός λόφου, όπου ήταν κατασκευασμένο ένα φράγμα, που χρησίμευε για τη συσσώρευση των υδάτων που κατέβαιναν από το πάνω μέρος του λόφου, είτε από πηγές είτε από τη βροχή. Το νερό έρρεε στη δεξαμενή μέσω πέντε καναλιών, που κατέβαιναν κάθετα και κατέληγαν σε ένα άλλο επίμηκες κανάλι. Από εδώ το νερό κατέληγε στη δεξαμενή διαμέσου κάποιων ανοιγμάτων που εξυπηρετούσαν το σκοπό αυτό. Η υδατοδεξαμενή έχει χωρητικότητα 27 μ3. Η πρόσοψη του Νυμφαίου απαρτίζεται από πέντε κολόνες δωρικού ρυθμού, ανάμεσα σε δύο πλευρικές παραστάδες.</p>
+<h2 class="mt-8 text-2xl">Οι οδοί</h2>
+<p class="mt-4">Στην Απολλωνία, ως αποτέλεσμα της αρχαιολογικής σκαπάνης, μας είναι γνωστή μία από τις κύριες οδούς της. Απ’ ό,τι φαίνεται διέσχιζε η οδός αυτή μια από τις βασικές πύλες της πόλης και κατευθυνόταν προς τη Στοά. Απ’ την οδό αυτή, που χρονολογείται τον 3ο π.Χ. αιώνα, έχουν αποκαλυφθεί δύο τμήματα συνολικού μήκους 450 μ.  Το πλάτος της, καθώς και των άλλων βασικών οδικών αξόνων της πόλης, που εν μέρει γνωρίζουμε, φτάνει στα 6-6,20 μ. Το οδόστρωμα είναι από ψιλό χαλίκι πάχους 0,60μ., ενώ στις πλευρές υπάρχουν αυλάκια τραπεζοειδούς τομής, επενδυμένα από λίθινες πλάκες, για την απομάκρυνση των επιφανειακών υδάτων.  Πάνω από τα αυλάκια, δίπλα στις εισόδους των κατοικιών, υπήρχαν πέτρινα γεφυράκια, αψιδωτά στο κάτω μέρος.  Για να αποφευχθεί η διάβρωση του χαλικιού από τα όμβρια ύδατα, στα σημεία όπου ο δρόμος είναι επικλινής, είχαν τοποθετηθεί ανά 3 μ λοξές πέτρινες συστοιχίες.</p>
+<h2 class="mt-8 text-2xl">Οι κατοικίες</h2>
+<p class="mt-4">Κυριαρχεί ο τύπος κατοικίας με περιστύλιο, με κεντρική αυλή περιστοιχισμένη από κολόνες. Μια κατοικία που ανασκάφτηκε στην Απολλωνία, που χρονολογείται τον 3ο-2ο αιώνα π.Χ., χτισμένη πάνω σε παλαιά θεμέλια, έχει διαστάσεις 30x12,5 μ και έχει πρόσβαση από τα στενά τμήματά της σε δύο παράλληλες οδούς. Οι εσωτερικοί διάδρομοι επικοινωνούν με όλους τους κύριους χώρους, αποτελώντας έτσι τον συνδετικό πυρήνα της κατοικίας. Οι χώροι όπου μένει η οικογένεια διαχωρίζονται από τους βοηθητικούς χώρους.</p>
+<p class="mt-4">Κατά τη ρωμαϊκή περίοδο διαδίδεται ο τύπος κατοικίας με αίθριο, στης οποίας τα περισσότερα δωμάτια των εύπορων οικογενειών είναι καλυμμένα από ψηφιδωτά. Τα ψηφιδωτά παριστάνουν συνθέσεις με γεωμετρικά, μυθολογικά ή φυτικά μοτίβα, και ανάγονται στην μετά το 2ο αιώνα περίοδο. Ανάμεσα στα μωσαϊκά της Απολλωνίας μεγάλης καλλιτεχνικής αξίας είναι εκείνο που παριστάνει τη μάχη με τις αμαζόνες, που βρέθηκε στο κτήριο ενός θερμόλουτρου, καθώς και το μωσαϊκό που παριστάνει τη βασίλισσα των αμαζόνων Πενθεσίλεια, την ώρα που ξεψυχάει στα χέρια του Αχιλλέα, ο οποίος εκφράζει την οδύνη του για τη βασίλισσα που σκότωσε.</p>
+<p class="mt-4">Το μνημείο των Αγωνοθετών (Βουλευτήριον)</p>
+<p class="mt-4">Το μνημείο των Αγωνοθετών είναι το κτήριο όπου πιθανόν να συνεδρίαζε το συμβούλιο της πόλης. Χτίστηκε τον 2ο αιώνα και βρίσκεται στο κέντρο της πόλης. Το μνημείο έχει διαστάσεις 14,4x19,2 μ και αποτελείται από τη στοά και την αίθουσα. Στην αίθουσα ξεχωρίζουν ο προθάλαμος, η ορχήστρα και η κερκίδα. Η κερκίδα, σε σχήμα πετάλου, αποτελούνταν από δέκα σειρές από τούβλα και επένδυση μαρμάρου. Η πρόσοψη της στοάς περιορίζεται από δύο πλευρικές παραστάδες και τέσσερις μαρμάρινους κίονες, που κατέληγαν σε κορινθιακά κιονόκρανα. Το επιστύλιο, που είναι ενωμένο με την ζωφόρο, χωρίζεται σε τρεις ζώνες από διακοσμητικές ταινίες, πάνω στις οποίες είναι χαραγμένη η επιγραφή ψήφισμα. Το αέτωμα είναι απλό, χωρίς διακόσμηση, ενώ το γείσο διαθέτει τονισμένο προφίλ με πλούσιο διάκοσμο. Η επιγραφή ψήφισμα, χαραγμένη στο επιστύλιο και το γείσο του μνημείου, μας κάνει γνωστό ότι το κτήριο αυτό ανεγέρθη από τον πραίτορα Κουίντο Πρόκουλο, αγωνοθέτη και αρχιερέα, στη μνήμη του αδερφού του, που υπήρξε και εκείνος αγωνοθέτης. Η επιγραφή αναφέρει επίσης ότι με την ευκαιρία εγκαινίων του μνημείου αγωνίστηκαν 25 ζευγάρια μονομάχων.</p>
+<h2 class="mt-8 text-2xl">Το Ωδείον</h2>
+<p class="mt-4">Το Ωδείο βρίσκεται κοντά στο μνημείο των Αγωνοθετών, σχεδόν αντίκρυ στην κύρια πρόσοψή του. Το εδώλιο του ωδείου έχει το σχήμα τμήματος κύκλου εγγεγραμμένου σε μια τετράγωνη κατασκευή. Αποτελείται από 13 σειρές σκαλιά και χωρούσε 400 θεατές. Καλυπτόταν από ξύλινη σκεπή, που στηριζόταν στους πλευρικούς τοίχους,  και σε μια σειρά από ξύλινες κολόνες που διέσχιζαν το κέντρο της αίθουσας. Από τα λίγα ίχνη που έχουν διασωθεί φαίνεται ότι το Ωδείον υπήρξε κτήριο πολυτελές και με πλούσιο διάκοσμο. Το εδώλιο ήταν επενδυμένο με λευκό μάρμαρο, ενώ το δάπεδο της ορχήστρας ήταν καλυμμένο από πολύχρωμες μαρμάρινες πλάκες. Οι τοίχοι ήταν διακοσμημένοι με διάφορες ζωγραφιές. Το Ωδείον χτίστηκε περίπου την ίδια εποχή με το μνημείο των Αγωνοθετών.</p></div>
+  </div>
+</article>
+</main>
+<footer class="on-brand mt-20 bg-brand-dark text-white">
+  <div class="wrap flex flex-wrap items-center justify-between gap-4 py-8">
+    <p class="font-serif">Πολιτιστικοί Πόροι της Αλβανίας · <span lang="sq">Resurset Kulturore të Shqipërisë</span></p>
+    <a href="credits.html" class="flex min-h-11 items-center underline">Συντελεστές και φορείς</a>
+  </div>
+</footer>
+<script src="assets/leaflet.js"></script>
+<script src="mockup.js" type="module"></script>
+</body>
+</html>

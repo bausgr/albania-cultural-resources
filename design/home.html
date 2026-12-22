@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Αρχική · Πολιτιστικοί Πόροι της Αλβανίας</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[2000] focus:rounded focus:bg-white focus:p-3 focus:text-brand-dark">Μετάβαση στο περιεχόμενο</a>
+<header class="on-brand bg-brand text-white">
+  <div class="wrap flex flex-wrap items-center gap-x-6 py-3">
+    <a href="home.html" class="flex min-h-11 items-center gap-3 no-underline">
+      <img src="logo.svg" alt="" width="48" height="48" class="rounded-md">
+      <span class="font-serif text-lg leading-tight font-semibold">Πολιτιστικοί Πόροι<br><span class="text-sm font-normal">της Αλβανίας</span></span>
+    </a>
+    <button id="menu-button" type="button" class="ml-auto min-h-11 rounded-lg border border-white/60 px-4 font-semibold md:hidden" aria-expanded="false" aria-controls="menu">Μενού</button>
+    <nav id="menu" aria-label="Κύρια πλοήγηση" class="hidden w-full md:ml-auto md:block md:w-auto">
+      <ul class="flex flex-col md:flex-row md:items-center md:gap-1">
+        <li><a href="home.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark underline decoration-2" aria-current="page">Αρχική</a></li><li><a href="category.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Κατηγορίες</a></li><li><a href="map.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Χάρτης</a></li><li><a href="credits.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Συντελεστές</a></li>
+        <li class="flex items-center gap-1 md:ml-4 md:border-l md:border-white/40 md:pl-4">
+          <span lang="el" aria-current="true" class="flex min-h-11 items-center rounded-full bg-white px-4 text-sm font-bold text-brand-dark">Ελληνικά</span>
+          <a href="#" lang="sq" hreflang="sq" class="flex min-h-11 items-center rounded-full px-4 text-sm font-bold no-underline hover:bg-brand-dark">Shqip</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="on-brand relative overflow-hidden bg-brand pt-6 pb-16 text-white">
+<svg class="pointer-events-none absolute inset-x-0 bottom-0 h-24 w-full sm:h-40" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" opacity=".18" d="M0 90C220 10 420 20 700 80s520 70 740-30v40C1210 160 940 160 690 115S220 70 0 140z"/></svg>
+<div class="wrap relative grid items-center gap-10 lg:grid-cols-[5fr_6fr]">
+  <div>
+    <p class="text-sm font-semibold tracking-[0.12em] uppercase">Πολιτιστικός χάρτης</p>
+    <h1 class="mt-3 text-4xl sm:text-5xl">Μνημεία, τόποι και παραδόσεις της Αλβανίας</h1>
+    <p class="mt-5 max-w-prose text-lg">Κάστρα, εκκλησίες, αρχαίες πόλεις, γέφυρες και μουσεία: 122 καταχωρίσεις με φωτογραφίες, σε ένδεκα κατηγορίες.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="map.html" class="btn-light">Άνοιγμα του χάρτη</a>
+      <a href="#categories" class="btn border-2 border-white text-white hover:bg-brand-dark">Δείτε τις κατηγορίες</a>
+    </div>
+  </div>
+  <ul class="flex items-start justify-center gap-2 sm:gap-4" aria-label="Εικόνες από την Αλβανία">
+<li class="w-1/5 max-w-36 h-56 sm:h-80 mt-0"><img src="assets/60A.jpg" alt="Η γέφυρα της Γκορίτσας στο Μπεράτ" class="size-full rounded-2xl border-4 border-white object-cover shadow-lg"></li>
+<li class="w-1/5 max-w-36 h-48 sm:h-72 mt-6"><img src="assets/64A.jpg" alt="Το κάστρο του Μπεράτ" class="size-full rounded-2xl border-4 border-white object-cover shadow-lg"></li>
+<li class="w-1/5 max-w-36 h-56 sm:h-80 -mt-1"><img src="assets/14A.jpg" alt="Ο ναός της Αγίας Τριάδας στο Μπεράτ" class="size-full rounded-2xl border-4 border-white object-cover shadow-lg"></li>
+<li class="w-1/5 max-w-36 h-40 sm:h-60 mt-14"><img src="assets/76S.jpg" alt="Η πόλη του Μπεράτ" class="size-full rounded-2xl border-4 border-white object-cover shadow-lg"></li>
+<li class="w-1/5 max-w-36 h-52 sm:h-76 mt-9"><img src="assets/24A.jpg" alt="Τοπίο των Πρεσπών" class="size-full rounded-2xl border-4 border-white object-cover shadow-lg"></li>
+</ul>
+</div>
+</section>
+<section id="categories" class="wrap pt-16">
+  <p class="eyebrow">Περιήγηση</p>
+  <h2 class="mt-2 text-3xl">Κατηγορίες</h2>
+  <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/76S.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Παραδοσιακοί οικισμοί και κατοικίες</span><span class="shrink-0 text-muted">10<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/64A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Οχυρωματικά μνημεία</span><span class="shrink-0 text-muted">11<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/14A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Εκκλησίες</span><span class="shrink-0 text-muted">29<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/31A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Μονές</span><span class="shrink-0 text-muted">12<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/81E.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Μουσεία</span><span class="shrink-0 text-muted">20<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/1A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Αρχαία περίοδος</span><span class="shrink-0 text-muted">6<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/24A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Ασκητήρια</span><span class="shrink-0 text-muted">5<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/101D.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Θεατρικά ιδρύματα</span><span class="shrink-0 text-muted">9<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/60A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Γέφυρες</span><span class="shrink-0 text-muted">5<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/55A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Μνημεία ισλαμικής λατρείας</span><span class="shrink-0 text-muted">10<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="category.html" class="card-link group h-full"><img src="assets/111A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="flex items-baseline justify-between gap-3 p-4"><span class="font-serif text-lg font-semibold group-hover:text-brand">Μουσική και χοροί</span><span class="shrink-0 text-muted">2<span class="sr-only"> καταχωρίσεις</span></span></span></a></li>
+  <li><a href="map.html" class="on-brand flex h-full min-h-40 flex-col justify-end rounded-2xl bg-brand p-6 text-white no-underline hover:bg-brand-dark"><span class="font-serif text-2xl font-semibold">Όλα στον χάρτη</span><span class="mt-1">Βρείτε τα μνημεία ανά περιοχή.</span></a></li>
+  </ul>
+</section>
+</main>
+<footer class="on-brand mt-20 bg-brand-dark text-white">
+  <div class="wrap flex flex-wrap items-center justify-between gap-4 py-8">
+    <p class="font-serif">Πολιτιστικοί Πόροι της Αλβανίας · <span lang="sq">Resurset Kulturore të Shqipërisë</span></p>
+    <a href="credits.html" class="flex min-h-11 items-center underline">Συντελεστές και φορείς</a>
+  </div>
+</footer>
+<script src="mockup.js" type="module"></script>
+</body>
+</html>

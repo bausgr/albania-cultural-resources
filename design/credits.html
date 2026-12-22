@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Συντελεστές · Πολιτιστικοί Πόροι της Αλβανίας</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[2000] focus:rounded focus:bg-white focus:p-3 focus:text-brand-dark">Μετάβαση στο περιεχόμενο</a>
+<header class="on-brand bg-brand text-white">
+  <div class="wrap flex flex-wrap items-center gap-x-6 py-3">
+    <a href="home.html" class="flex min-h-11 items-center gap-3 no-underline">
+      <img src="logo.svg" alt="" width="48" height="48" class="rounded-md">
+      <span class="font-serif text-lg leading-tight font-semibold">Πολιτιστικοί Πόροι<br><span class="text-sm font-normal">της Αλβανίας</span></span>
+    </a>
+    <button id="menu-button" type="button" class="ml-auto min-h-11 rounded-lg border border-white/60 px-4 font-semibold md:hidden" aria-expanded="false" aria-controls="menu">Μενού</button>
+    <nav id="menu" aria-label="Κύρια πλοήγηση" class="hidden w-full md:ml-auto md:block md:w-auto">
+      <ul class="flex flex-col md:flex-row md:items-center md:gap-1">
+        <li><a href="home.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Αρχική</a></li><li><a href="category.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Κατηγορίες</a></li><li><a href="map.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Χάρτης</a></li><li><a href="credits.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark underline decoration-2" aria-current="page">Συντελεστές</a></li>
+        <li class="flex items-center gap-1 md:ml-4 md:border-l md:border-white/40 md:pl-4">
+          <span lang="el" aria-current="true" class="flex min-h-11 items-center rounded-full bg-white px-4 text-sm font-bold text-brand-dark">Ελληνικά</span>
+          <a href="#" lang="sq" hreflang="sq" class="flex min-h-11 items-center rounded-full px-4 text-sm font-bold no-underline hover:bg-brand-dark">Shqip</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap max-w-3xl pt-10">
+  <h1 class="text-4xl">Συντελεστές</h1>
+  <p class="mt-4 text-lg">Το έργο υλοποιήθηκε στο πλαίσιο του Προγράμματος «Προώθηση Δημιουργίας Βιώσιμων Πολιτιστικών Θεσμών στην Περιφέρεια της Αλβανίας».</p>
+  <h2 class="mt-10 text-2xl">Φορείς υλοποίησης</h2>
+  <ul class="mt-4 grid gap-4">
+    <li class="card flex items-start gap-4 p-5"><img src="assets/foreis_img1.gif" alt="" width="103" height="46" class="shrink-0"><p><strong>Πανεπιστήμιο Αθηνών</strong>, Τμήμα Βιολογίας, Τομέας Οικολογίας - Ταξινομικής<br><span class="text-muted">Υπεύθυνοι: Ι. Μπίτης, Λέκτορας · Δ. Νταλής, Δρ. Βιολόγος</span></p></li>
+    <li class="card flex items-start gap-4 p-5"><img src="assets/foreis_img2.gif" alt="" width="55" height="52" class="shrink-0"><p><strong>«Fryma e Dashurisë»</strong>, Ίδρυμα «Πνοή Αγάπης» της Ορθοδόξου Αυτοκεφάλου Εκκλησίας της Αλβανίας<br><span class="text-muted">Υπεύθυνος: Γ. Παπαδόπουλος</span></p></li>
+  </ul>
+  <h2 class="mt-10 text-2xl">Φορέας χρηματοδότησης</h2>
+  <p class="mt-3">Πρόγραμμα Αναπτυξιακής Συνεργασίας, Υπουργείο Εξωτερικών, Διεύθυνση Αναπτυξιακής Πολιτικής</p>
+  <h2 class="mt-10 text-2xl">Υλοποίηση του αρχικού CD-ROM</h2>
+  <dl class="mt-3 grid gap-x-6 gap-y-2 sm:grid-cols-[auto_1fr]">
+    <dt class="font-semibold">Καλλιτεχνική επιμέλεια</dt><dd>PostScriptum, Μίκα Κουρμπέλη</dd>
+    <dt class="font-semibold">Βάση δεδομένων καταγραφής</dt><dd>Prof. dr. Pirro Thomo</dd>
+    <dt class="font-semibold">Προγραμματισμός</dt><dd>PostScriptum, Χρήστος Βασδάρης</dd>
+    <dt class="font-semibold">Διεύθυνση έργου</dt><dd>PostScriptum, Κωνσταντίνος Χριστοδουλάκης</dd>
+  </dl>
+</div>
+</main>
+<footer class="on-brand mt-20 bg-brand-dark text-white">
+  <div class="wrap flex flex-wrap items-center justify-between gap-4 py-8">
+    <p class="font-serif">Πολιτιστικοί Πόροι της Αλβανίας · <span lang="sq">Resurset Kulturore të Shqipërisë</span></p>
+    <a href="credits.html" class="flex min-h-11 items-center underline">Συντελεστές και φορείς</a>
+  </div>
+</footer>
+<script src="mockup.js" type="module"></script>
+</body>
+</html>

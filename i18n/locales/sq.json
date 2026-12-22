@@ -1,0 +1,26 @@
+{
+  "site": { "name": "Resurset Kulturore të Shqipërisë", "titleTop": "Resurset Kulturore", "titleBottom": "të Shqipërisë" },
+  "nav": { "home": "Kreu", "categories": "Kategoritë", "map": "Harta", "credits": "Kontribuesit", "menu": "Menyja", "main": "Navigimi kryesor", "footer": "Navigimi i fundfaqes", "breadcrumb": "Shtegu", "skip": "Kalo te përmbajtja" },
+  "capsules": { "label": "Pamje nga Shqipëria", "gorica": "Ura e Goricës në Berat", "castle": "Kalaja e Beratit", "church": "Kisha e Shën Triadhës në Berat", "town": "Qyteti i Beratit", "prespa": "Piktura shkëmbore në Prespë" },
+  "home": { "eyebrow": "Harta kulturore", "title": "Monumente, vende dhe tradita të Shqipërisë", "intro": "Kala, kisha, qytete antike, ura dhe muze: {count} zëra me fotografi, në njëmbëdhjetë kategori.", "openMap": "Hap hartën", "seeCategories": "Shiko kategoritë", "browse": "Shfleto", "mapTile": "Të gjitha në hartë", "mapTileText": "Gjeni monumentet sipas zonës." },
+  "count": { "entries": "{n} zëra | {n} zë | {n} zëra", "monuments": "{n} monumente | {n} monument | {n} monumente", "onMap": "{n} monumente në hartë | {n} monument në hartë | {n} monumente në hartë" },
+  "filter": { "all": "Të gjitha", "subcategory": "Nënkategoria", "district": "Zona", "empty": "Nuk ka monumente me këta filtra. Provoni një zonë tjetër." },
+  "category": { "intro": "Hyrje", "readIntro": "Lexoni të gjithë hyrjen" },
+  "gallery": { "previous": "Fotografia e mëparshme", "next": "Fotografia tjetër", "show": "Fotografia {number}: {caption}" },
+  "fact": { "category": "Kategoria", "period": "Periudha", "district": "Zona", "metropolis": "Mitropolia" },
+  "map": { "title": "Harta kulturore", "help": "Zgjidhni një kategori dhe pastaj një monument nga lista ose nga harta.", "filter": "Filtri i kategorisë", "list": "Monumentet", "region": "Harta e Shqipërisë me monumentet. E njëjta listë gjendet pranë hartës.", "open": "Shiko monumentin", "openNamed": "Shiko monumentin: {title}", "position": "Vendndodhja në hartë: {title}", "approximate": "Vendndodhja në hartë është e përafërt." },
+  "credits": {
+    "programme": "Projekti u realizua në kuadër të Programit “Promovim i krijimit të institucioneve kulturore afatgjata në Shqipëri”.",
+    "implementers": "Subjektet e implementimit",
+    "university": "Universiteti i Athinës, Dega e Biologjisë, Sektori i Ekologjisë - Klasifikimit",
+    "universityPeople": "Përgjegjës: I. Bitis, Lektor · D. Dalis, Dr. Biolog",
+    "foundation": "Fondacioni “Fryma e Dashurisë”, Kisha Orthodhokse Autoqefale e Shqipërisë",
+    "foundationPeople": "Përgjegjës: J. Papadhopuli",
+    "funderTitle": "Subjekti financues",
+    "funder": "Programi për Zhvillimin e Bashkëpunimit, Ministria e Jashtme e Greqisë, Drejtoria e Politikës për Zhvillimin",
+    "originalTitle": "Përgatitja e CD-ROM-it origjinal",
+    "roles": { "art": "Përkujdesja artistike", "database": "Hartimi i bazës së të dhënave", "code": "Programimi", "management": "Drejtimi i veprës" },
+    "people": { "art": "PostScriptum, Mika Kourbeli", "database": "Prof. dr. Pirro Thomo", "code": "PostScriptum, Christos Vasdaris", "management": "PostScriptum, Konstantinos Christodoulakis" }
+  },
+  "error": { "notFound": "Faqja nuk u gjet", "generic": "Diçka shkoi keq", "back": "Kthehu te kreu" }
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Εκκλησίες · Πολιτιστικοί Πόροι της Αλβανίας</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[2000] focus:rounded focus:bg-white focus:p-3 focus:text-brand-dark">Μετάβαση στο περιεχόμενο</a>
+<header class="on-brand bg-brand text-white">
+  <div class="wrap flex flex-wrap items-center gap-x-6 py-3">
+    <a href="home.html" class="flex min-h-11 items-center gap-3 no-underline">
+      <img src="logo.svg" alt="" width="48" height="48" class="rounded-md">
+      <span class="font-serif text-lg leading-tight font-semibold">Πολιτιστικοί Πόροι<br><span class="text-sm font-normal">της Αλβανίας</span></span>
+    </a>
+    <button id="menu-button" type="button" class="ml-auto min-h-11 rounded-lg border border-white/60 px-4 font-semibold md:hidden" aria-expanded="false" aria-controls="menu">Μενού</button>
+    <nav id="menu" aria-label="Κύρια πλοήγηση" class="hidden w-full md:ml-auto md:block md:w-auto">
+      <ul class="flex flex-col md:flex-row md:items-center md:gap-1">
+        <li><a href="home.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Αρχική</a></li><li><a href="category.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark underline decoration-2" aria-current="page">Κατηγορίες</a></li><li><a href="map.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Χάρτης</a></li><li><a href="credits.html" class="flex min-h-11 items-center rounded-lg px-3 font-semibold hover:bg-brand-dark no-underline">Συντελεστές</a></li>
+        <li class="flex items-center gap-1 md:ml-4 md:border-l md:border-white/40 md:pl-4">
+          <span lang="el" aria-current="true" class="flex min-h-11 items-center rounded-full bg-white px-4 text-sm font-bold text-brand-dark">Ελληνικά</span>
+          <a href="#" lang="sq" hreflang="sq" class="flex min-h-11 items-center rounded-full px-4 text-sm font-bold no-underline hover:bg-brand-dark">Shqip</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap pt-10">
+  <nav aria-label="Διαδρομή" class="text-sm"><a href="home.html">Αρχική</a> <span aria-hidden="true">/</span> <span aria-current="page">Εκκλησίες</span></nav>
+  <h1 class="mt-3 text-4xl">Εκκλησίες</h1>
+  <form class="card mt-6 grid gap-4 p-4 sm:grid-cols-[1fr_1fr_auto] sm:items-end">
+    <label class="font-semibold">Υποκατηγορία
+      <select id="filter-sub" class="mt-1 block min-h-11 w-full rounded-lg border border-muted bg-white px-3 font-normal"><option value="">Όλες</option><option value="1">Παλαιοχριστιανικά μνημεία</option><option value="2">Μνημεία της Βυζαντινής περιόδου</option><option value="3">Μνημεία της Μεταβυζαντινής περιόδου</option></select>
+    </label>
+    <label class="font-semibold">Περιοχή
+      <select id="filter-loc" class="mt-1 block min-h-11 w-full rounded-lg border border-muted bg-white px-3 font-normal"><option value="">Όλες</option><option value="1">Αγίοι Σαράντα</option><option value="3">Αργυρόκαστρο</option><option value="2">Αυλώνα</option><option value="4">Δυρράχιο</option><option value="7">Κορυτσά</option><option value="19">Μαλακάστρα</option><option value="10">Μπεράτ</option><option value="13">Περμέτη</option><option value="25">Πεσκοπί</option><option value="12">Πόγραντετς</option><option value="26">Ρέσεν</option><option value="16">Τίρανα</option><option value="17">Φιέρι</option><option value="21">Χιμάρα</option></select>
+    </label>
+    <p id="result-count" role="status" class="min-h-11 content-center font-semibold">29 μνημεία</p>
+  </form>
+  <p id="empty" class="mt-10" hidden>Δεν υπάρχουν μνημεία με αυτά τα φίλτρα. Δοκιμάστε άλλη περιοχή.</p>
+  <section data-group="1" class="mt-12">
+    <h2 class="text-2xl">Παλαιοχριστιανικά μνημεία</h2>
+    <details class="mt-3 max-w-prose"><summary class="flex min-h-11 items-center font-semibold text-brand">Εισαγωγή στην περίοδο</summary><p class="text-muted">Tα μέρη της Αλβανίας συγκαταλέγονται στους αποστολικούς τόπους, που ευτύχησαν να δεχτούνε το ευαγγελικό μήνυμα τον πρώτο κιόλας μεταχριστιανικό αιώνα, όπως αποδεικνύεται από τις επιστολές του Απόστολου Παύλου. Με την εισχώρηση του χριστιανισμού γνώρισε…</p></details>
+    <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    <li data-loc="1"><a href="monument.html" class="card-link group h-full"><img src="assets/7A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Βαπτιστήριο Βουθρωτού</span><span class="mt-1 block text-sm text-muted">Αγίοι Σαράντα</span></span></a></li>
+    <li data-loc="16"><a href="monument.html" class="card-link group h-full"><img src="assets/11A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Βασιλική Τιράνων</span><span class="mt-1 block text-sm text-muted">Τίρανα</span></span></a></li>
+    <li data-loc="4"><a href="monument.html" class="card-link group h-full"><img src="assets/6A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Βασιλική του Arapaj, Δυρράχιο</span><span class="mt-1 block text-sm text-muted">Δυρράχιο</span></span></a></li>
+    <li data-loc="12"><a href="monument.html" class="card-link group h-full"><img src="assets/10A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Τρίκογχος ναός στο Lin του Πόγραντετς</span><span class="mt-1 block text-sm text-muted">Πόγραντετς</span></span></a></li>
+    <li data-loc="1"><a href="monument.html" class="card-link group h-full"><img src="assets/8A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Μεγάλη Βασιλική Βουθρωτού</span><span class="mt-1 block text-sm text-muted">Αγίοι Σαράντα</span></span></a></li>
+    <li data-loc="19"><a href="monument.html" class="card-link group h-full"><img src="assets/9A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Βασιλική Βυλλίδας</span><span class="mt-1 block text-sm text-muted">Μαλακάστρα</span></span></a></li>
+    </ul>
+  </section>
+  <section data-group="2" class="mt-12">
+    <h2 class="text-2xl">Μνημεία της Βυζαντινής περιόδου</h2>
+    <details class="mt-3 max-w-prose"><summary class="flex min-h-11 items-center font-semibold text-brand">Εισαγωγή στην περίοδο</summary><p class="text-muted">Η περίοδος που διαδέχεται την παλαιοχριστιανική εποχή αρχίζει με μια σιωπή των πηγών σχετικά με την ανέγερση νέων κτηρίων· απουσιάζουν επίσης και τα ίδια τα μνημεία αυτής της περιόδου. Οι γραπτές πηγές της εποχής κάνουν ενίοτε λόγο για τα κτήρια της…</p></details>
+    <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    <li data-loc="10"><a href="monument.html" class="card-link group h-full"><img src="assets/14A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Αγίας Τριάδας, Μπεράτ</span><span class="mt-1 block text-sm text-muted">Μπεράτ</span></span></a></li>
+    <li data-loc="10"><a href="monument.html" class="card-link group h-full"><img src="assets/15A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Αγίου Μιχαήλ, Μπεράτ</span><span class="mt-1 block text-sm text-muted">Μπεράτ</span></span></a></li>
+    <li data-loc="10"><a href="monument.html" class="card-link group h-full"><img src="assets/21A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Αγίου Νικολάου στην Perondi του Μπεράτ</span><span class="mt-1 block text-sm text-muted">Μπεράτ</span></span></a></li>
+    <li data-loc="13"><a href="monument.html" class="card-link group h-full"><img src="assets/41A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Κοιμήσεως της Θεοτόκου Ελεούσας</span><span class="mt-1 block text-sm text-muted">Περμέτη</span></span></a></li>
+    <li data-loc="13"><a href="monument.html" class="card-link group h-full"><img src="assets/16A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός της Θεοτόκου Kosine, Πρεμετή</span><span class="mt-1 block text-sm text-muted">Περμέτη</span></span></a></li>
+    <li data-loc="3"><a href="monument.html" class="card-link group h-full"><img src="assets/22A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός της Θεοτόκου στην Άνω Επισκοπή</span><span class="mt-1 block text-sm text-muted">Αργυρόκαστρο</span></span></a></li>
+    <li data-loc="3"><a href="monument.html" class="card-link group h-full"><img src="assets/17A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός της Θεοτόκου στο Λάμποβο του Σταυρού</span><span class="mt-1 block text-sm text-muted">Αργυρόκαστρο</span></span></a></li>
+    <li data-loc="10"><a href="monument.html" class="card-link group h-full"><img src="assets/13A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός της Παναγίας Βλαχέρνας, Μπεράτ</span><span class="mt-1 block text-sm text-muted">Μπεράτ</span></span></a></li>
+    <li data-loc="7"><a href="monument.html" class="card-link group h-full"><img src="assets/19A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός του Χριστού στη Μπόριε Κορυτσάς</span><span class="mt-1 block text-sm text-muted">Κορυτσά</span></span></a></li>
+    <li data-loc="1"><a href="monument.html" class="card-link group h-full"><img src="assets/20A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Καθολικό της Μονής Αγίου Νικολάου στο Μεσοπόταμο</span><span class="mt-1 block text-sm text-muted">Αγίοι Σαράντα</span></span></a></li>
+    <li data-loc="2"><a href="monument.html" class="card-link group h-full"><img src="assets/23A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Καθολικό της Μονής Θεοτόκου, Zvernec</span><span class="mt-1 block text-sm text-muted">Αυλώνα</span></span></a></li>
+    <li data-loc="17"><a href="monument.html" class="card-link group h-full"><img src="assets/18A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Καθολικό της Μονής Θεοτόκου στην Απολλωνία</span><span class="mt-1 block text-sm text-muted">Φιέρι</span></span></a></li>
+    <li data-loc="25"><a href="monument.html" class="card-link group h-full"><img src="assets/119A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ναός Μεταμόρφωσης στο Herbel, Dibër</span><span class="mt-1 block text-sm text-muted">Πεσκοπί</span></span></a></li>
+    <li data-loc="26"><a href="monument.html" class="card-link group h-full"><img src="assets/120A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ναός του Αγίου Σωτήρα στο Rubik, Mirditë</span><span class="mt-1 block text-sm text-muted">Ρέσεν</span></span></a></li>
+    </ul>
+  </section>
+  <section data-group="3" class="mt-12">
+    <h2 class="text-2xl">Μνημεία της Μεταβυζαντινής περιόδου</h2>
+    <details class="mt-3 max-w-prose"><summary class="flex min-h-11 items-center font-semibold text-brand">Εισαγωγή στην περίοδο</summary><p class="text-muted">Η οθωμανική κατάκτηση των 14ου-15ου αι. έθεσε τέρμα στη χιλιετή βυζαντινή περίοδο, που σημείωσε σημαντικά επιτεύγματα στον αρχιτεκτονικό και καλλιτεχνικό τομέα. Όμως, χάρη στην πλούσια αυτή παράδοση, η χριστιανική αρχιτεκτονική και τέχνη, με την πρώτη…</p></details>
+    <ul class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    <li data-loc="7"><a href="monument.html" class="card-link group h-full"><img src="assets/46A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Μοσχόπολη</span><span class="mt-1 block text-sm text-muted">Κορυτσά</span></span></a></li>
+    <li data-loc="7"><a href="monument.html" class="card-link group h-full"><img src="assets/50B.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Αγίου Αθανασίου, Μοσχόπολη</span><span class="mt-1 block text-sm text-muted">Κορυτσά</span></span></a></li>
+    <li data-loc="17"><a href="monument.html" class="card-link group h-full"><img src="assets/43A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Αγίου Γεωργίου, Λιμπόφσα</span><span class="mt-1 block text-sm text-muted">Φιέρι</span></span></a></li>
+    <li data-loc="7"><a href="monument.html" class="card-link group h-full"><img src="assets/48A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Αγίου Νικολάου, Μοσχόπολη</span><span class="mt-1 block text-sm text-muted">Κορυτσά</span></span></a></li>
+    <li data-loc="21"><a href="monument.html" class="card-link group h-full"><img src="assets/40A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Αγίων Πάντων, Χιμάρα</span><span class="mt-1 block text-sm text-muted">Χιμάρα</span></span></a></li>
+    <li data-loc="7"><a href="monument.html" class="card-link group h-full"><img src="assets/47B.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Κοιμήσεως Θεοτόκου, Μοσχόπολη</span><span class="mt-1 block text-sm text-muted">Κορυτσά</span></span></a></li>
+    <li data-loc="3"><a href="monument.html" class="card-link group h-full"><img src="assets/42A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Κοιμήσεως της Θεοτόκου, Ζερβάτες</span><span class="mt-1 block text-sm text-muted">Αργυρόκαστρο</span></span></a></li>
+    <li data-loc="7"><a href="monument.html" class="card-link group h-full"><img src="assets/49A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός Ταξιάρχου Μιχαήλ, Μοσχόπολη</span><span class="mt-1 block text-sm text-muted">Κορυτσά</span></span></a></li>
+    <li data-loc="3"><a href="monument.html" class="card-link group h-full"><img src="assets/44A.jpg" alt="" loading="lazy" width="530" height="397" class="photo"><span class="block p-4"><span class="block font-serif font-semibold group-hover:text-brand">Ι. Ναός της Θεοτόκου Βραχογοραντζή</span><span class="mt-1 block text-sm text-muted">Αργυρόκαστρο</span></span></a></li>
+    </ul>
+  </section>
+</div>
+</main>
+<footer class="on-brand mt-20 bg-brand-dark text-white">
+  <div class="wrap flex flex-wrap items-center justify-between gap-4 py-8">
+    <p class="font-serif">Πολιτιστικοί Πόροι της Αλβανίας · <span lang="sq">Resurset Kulturore të Shqipërisë</span></p>
+    <a href="credits.html" class="flex min-h-11 items-center underline">Συντελεστές και φορείς</a>
+  </div>
+</footer>
+<script src="mockup.js" type="module"></script>
+</body>
+</html>
