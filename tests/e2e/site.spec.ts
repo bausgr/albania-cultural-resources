@@ -165,7 +165,7 @@ test('the mobile menu closes after choosing the current page', async ({ page }) 
 
 test('highlights exactly one menu link for where the visitor is', async ({ page }) => {
   const menu = page.getByRole('navigation', { name: 'Κύρια πλοήγηση' })
-  const current = menu.locator('a.bg-brand-dark')
+  const current = menu.locator('a.bg-white')
   await page.goto('/el', { waitUntil: 'networkidle' })
   await expect(current).toHaveText('Αρχική')
   await menu.getByRole('link', { name: 'Κατηγορίες' }).click()
